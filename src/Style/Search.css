@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+.search-input{
+  border: none;
+
+}
+.search_div {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  /* max-width: 352px;            */
+  height: 50px;
+  margin: 16px auto 0;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1;
+  letter-spacing: 0.6px;
+  text-transform: capitalize;
+}
+
+.search_div input {
+  width: 100%;
+  height: 45px;
+
+  padding-left: 40px;
+  padding-right: 12px;
+
+  font-family: "Lato", sans-serif;
+  font-size: 13.5px;
+
+  border: 1px solid #DDDDDD;
+  border-radius: 3px;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #9ca3af;
+}
+
+@media (max-width: 768px) {
+  .search-input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-input {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

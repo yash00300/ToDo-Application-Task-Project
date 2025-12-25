@@ -1,0 +1,47 @@
+.TodoSection{
+  /* border: 2px solid black; */
+  height: 434px;
+  width: 386px;
+  margin: 0 auto;
+}
+
+.Add-Task-Btn {
+  position: absolute;
+  bottom: 20px;
+  right: 550px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #034EA2;
+  color: white;
+  font-size: 36px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.Add-Task-Btn:hover {
+  margin-bottom: 2px;
+  transform: translateY(-2px);   /* upar lift */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+.plus{
+  position: relative;
+  top: -2px;
+  font-weight: 300;
+  font-size: 35px;
+}
+
+@media (max-width: 768px) {
+  .TodoSection {
+    width: 100%;
+    height: auto;
+  }
+
+  .Add-Task-Btn {
+    right: 40px;
+  }
+}
+
+
+
+
